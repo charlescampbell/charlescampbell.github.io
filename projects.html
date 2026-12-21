@@ -42,15 +42,42 @@
       <div class='col-lg-8'>
         <div class='experience-wrapper'>
           <div class='experience margin-b-50'>
-            <h4>Pion (formally Student Beans)</h4>
+            <h4>Pion (formerly Student Beans)</h4>
 
             <div class='architect-implement-projects'>
               <h6 class='font-lite-black margin-t-10'>Architected & Implemented:</h6>
               <br>
 
               <div class='project-division'>
+                <h5>User Management API (In Progress)</h5>
+                <p class='margin-tb-10'>A service to manage client portal users and keep several access patterns in sync from a single API.</p>
+
+                <div class='project-links'>
+                  <span class='tools'>
+                    <span class='tool tool-app'>AWS COGNITO</span>
+                    <span class='tool tool-tpt'>SALESFORCE</span>
+                  </span>
+                </div>
+              </div>
+
+              <div class='project-division'>
+                <hr>
+                <h5>Account Impersonation</h5>
+                <p class='margin-tb-10'>A system to give internal teams secure, time-limited access to client accounts, with every session audited. The project also included a Claude skill to search the audit logs.</p>
+
+                <div class='project-links'>
+                  <span class='tools'>
+                    <span class='tool tool-app'>AWS COGNITO</span>
+                    <span class='tool tool-tool'>AWS QUICKSIGHT</span>
+                    <span class='tool tool-lambda'>TOKEN EXCHANGE</span>
+                  </span>
+                </div>
+              </div>
+
+              <div class='project-division'>
+                <hr>
                 <h5>Authentication Management Service</h5>
-                <p class='margin-tb-10'>A service to manage authentication for our internal tools and external partners.</p>
+                <p class='margin-tb-10'>A service to manage authentication for our internal tools and external partners. The project also included moving to least privilege, introducing signing key rotation and reducing KMS and GuardDuty costs by 55%.</p>
 
                 <div class='project-links'>
                   <span class='tools'>
@@ -67,7 +94,7 @@
               <div class='project-division'>
                 <hr>
                 <h5>Secure Webhook Publishing Service</h5>
-                <p class='margin-tb-10'>A service to securely publish content to partners webhooks.</p>
+                <p class='margin-tb-10'>A service to securely publish signed content to partners' webhooks.</p>
 
                 <div class='project-links'>
                   <span class='tools'>
@@ -75,6 +102,7 @@
                     <span class='tool tool-lambda'>LAMBDA</span>
                     <span class='tool tool-terraform'>TERRAFORM</span>
                     <span class='tool tool-kinesis'>AWS KMS</span>
+                    <span class='tool tool-sqs'>SQS</span>
                   </span>
                 </div>
               </div>
@@ -96,7 +124,7 @@
               <div class='project-division'>
                 <hr>
                 <h5>Bruno Automated API Testing</h5>
-                <p class='margin-tb-10'>Automated API testing using Bruno to ensure our APIs are working as expected before deployment.</p>
+                <p class='margin-tb-10'>Automated API testing using Bruno to ensure our APIs are working as expected before deployment, and to validate security patches faster.</p>
 
                 <div class='project-links'>
                   <span class='tools'>
@@ -127,7 +155,7 @@
               <div class='project-division'>
                 <hr>
                 <h5>Content Recommendations</h5>
-                <p class='margin-tb-10'>A backend service to build recommended content using AWS personalise to drive user engagement.</p>
+                <p class='margin-tb-10'>A backend service to build recommended content using AWS Personalize to drive user engagement, with offer updates streamed in real time.</p>
 
                 <div class='project-links'>
                   <span class='tools'>
@@ -135,7 +163,7 @@
                     <span class='tool tool-lambda'>LAMBDA</span>
                     <span class='tool tool-terraform'>TERRAFORM</span>
                     <span class='tool tool-tpt'>CUSTOMER.IO</span>
-                    <span class='tool tool-app'>AWS PERSONALISE</span>
+                    <span class='tool tool-app'>AWS PERSONALIZE</span>
                   </span>
                 </div>
               </div>
@@ -226,6 +254,43 @@
               <br>
 
               <div class='project-division'>
+                <h5>AI Engineering Harness</h5>
+                <p class='margin-tb-10'>A shared set of Claude skills and hooks to ensure agent generated code meets our standards without compromising development speed.</p>
+
+                <div class='project-links'>
+                  <span class='tools'>
+                    <span class='tool tool-tool'>CLAUDE</span>
+                  </span>
+                </div>
+              </div>
+
+              <div class='project-division'>
+                <hr>
+                <h5>Leads API and Portal Page</h5>
+                <p class='margin-tb-10'>Relaunch of our leads API, alongside a portal page to enable brands to view and export their leads with counts updated in real time.</p>
+
+                <div class='project-links'>
+                  <span class='tools'>
+                    <span class='tool tool-standard'>API</span>
+                    <span class='tool tool-dynamodb'>CHANGE STREAMS</span>
+                  </span>
+                </div>
+              </div>
+
+              <div class='project-division'>
+                <hr>
+                <h5>Automated Dependency Updates</h5>
+                <p class='margin-tb-10'>Integration of Renovate, a dependency update tool into our Node services to replace manual patching and ensure security and stability of our products.</p>
+
+                <div class='project-links'>
+                  <span class='tools'>
+                    <span class='tool tool-tpt'>RENOVATE</span>
+                  </span>
+                </div>
+              </div>
+
+              <div class='project-division'>
+                <hr>
                 <h5>Batch Content A/B Testing Tool</h5>
                 <p class='margin-tb-10'>A backend product to enable our content managers to easily A/B test categorisation of products to boost engagement.</p>
 
@@ -241,7 +306,7 @@
               <div class='project-division'>
                 <hr>
                 <h5>Improved Search Tool</h5>
-                <p class='margin-tb-10'>Integration of Algolia, a search-as-a-service tool into the Student Beans stack to greatly the performance and content accuracy of the Student Beans search.</p>
+                <p class='margin-tb-10'>Integration of Algolia, a search-as-a-service tool into the Student Beans stack to greatly improve the performance and content accuracy of the Student Beans search.</p>
 
                 <div class='project-links'>
                   <span class='tools'>
